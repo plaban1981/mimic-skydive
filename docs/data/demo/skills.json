@@ -1,0 +1,28 @@
+{
+ "open notepad and write \"{0}\"": [
+  {
+   "kind": "open_app",
+   "selector": null,
+   "text": "notepad",
+   "expect": "window_contains",
+   "expect_value": "Notepad",
+   "to": "",
+   "subject": "",
+   "place": ""
+  },
+  {
+   "kind": "type",
+   "selector": {
+    "role": "Document",
+    "name": "Text editor",
+    "nth": 0
+   },
+   "text": "{0}",
+   "expect": "value_contains",
+   "expect_value": "{0}",
+   "to": "",
+   "subject": "",
+   "place": ""
+  }
+ ]
+}

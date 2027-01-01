@@ -1,0 +1,218 @@
+{
+ "ओपन गिटहब.": [
+  {
+   "kind": "goto",
+   "selector": null,
+   "text": "https://github.com",
+   "expect": "none",
+   "expect_value": "",
+   "to": "",
+   "subject": "",
+   "place": ""
+  }
+ ],
+ "open my gmail and draft an email.": [
+  {
+   "kind": "goto",
+   "selector": null,
+   "text": "https://mail.google.com/",
+   "expect": "none",
+   "expect_value": "",
+   "to": "",
+   "subject": "",
+   "place": ""
+  }
+ ],
+ "yeah, it is fine. thank you. i want you now to open my github account": [
+  {
+   "kind": "goto",
+   "selector": null,
+   "text": "https://github.com/dashboard",
+   "expect": "none",
+   "expect_value": "",
+   "to": "",
+   "subject": "",
+   "place": ""
+  }
+ ],
+ "open loop hyphen engineering folder.": [
+  {
+   "kind": "find_files",
+   "selector": null,
+   "text": "loop-engineering",
+   "expect": "none",
+   "expect_value": "",
+   "to": "",
+   "subject": "",
+   "place": ""
+  }
+ ],
+ "आप ब्राउज़र ओपन करके graphs.study वेबसाइट खोजिए.": [
+  {
+   "kind": "goto",
+   "selector": null,
+   "text": "graphs.study",
+   "expect": "none",
+   "expect_value": "",
+   "to": "",
+   "subject": "",
+   "place": ""
+  }
+ ],
+ "ग्रास्प, g-r-a-s-p स्टडी वेबसाइट.": [
+  {
+   "kind": "goto",
+   "selector": null,
+   "text": "Grasp study website",
+   "expect": "none",
+   "expect_value": "",
+   "to": "",
+   "subject": "",
+   "place": ""
+  }
+ ],
+ "open grasp.study website for me.": [
+  {
+   "kind": "goto",
+   "selector": null,
+   "text": "grasp.study",
+   "expect": "none",
+   "expect_value": "",
+   "to": "",
+   "subject": "",
+   "place": ""
+  }
+ ],
+ "can you open grass dot study for me?": [
+  {
+   "kind": "goto",
+   "selector": null,
+   "text": "grass.study",
+   "expect": "none",
+   "expect_value": "",
+   "to": "",
+   "subject": "",
+   "place": ""
+  }
+ ],
+ "open grasp.study in chrome.": [
+  {
+   "kind": "goto",
+   "selector": null,
+   "text": "grasp.study",
+   "expect": "none",
+   "expect_value": "",
+   "to": "",
+   "subject": "",
+   "place": ""
+  }
+ ],
+ "open my gmail in chrome.": [
+  {
+   "kind": "goto",
+   "selector": null,
+   "text": "https://mail.google.com",
+   "expect": "none",
+   "expect_value": "",
+   "to": "",
+   "subject": "",
+   "place": ""
+  }
+ ],
+ "search for all meals from tata aia.": [
+  {
+   "kind": "goto",
+   "selector": null,
+   "text": "https://mail.google.com/mail/u/0/#search/from%3A%22Tata+AIA%22",
+   "expect": "none",
+   "expect_value": "",
+   "to": "",
+   "subject": "",
+   "place": ""
+  }
+ ],
+ "documents. it should be called calculator.": [
+  {
+   "kind": "make_folder",
+   "selector": null,
+   "text": "calculator",
+   "expect": "none",
+   "expect_value": "",
+   "to": "",
+   "subject": "",
+   "place": "documents"
+  }
+ ],
+ "he turned, opened his code.": [
+  {
+   "kind": "open_app",
+   "selector": null,
+   "text": "code",
+   "expect": "window_contains",
+   "expect_value": "Visual Studio Code",
+   "to": "",
+   "subject": "",
+   "place": ""
+  }
+ ],
+ "hey, turn, open my gmail account.": [
+  {
+   "kind": "goto",
+   "selector": null,
+   "text": "https://mail.google.com",
+   "expect": "none",
+   "expect_value": "",
+   "to": "",
+   "subject": "",
+   "place": ""
+  }
+ ],
+ "hey tom, can you run script.py in calculator folder?": [
+  {
+   "kind": "run_script",
+   "selector": null,
+   "text": "calculator/script.py",
+   "expect": "none",
+   "expect_value": "",
+   "to": "",
+   "subject": "",
+   "place": "documents"
+  }
+ ],
+ "hey, tun, can you open my github account?": [
+  {
+   "kind": "goto",
+   "selector": null,
+   "text": "github.com",
+   "expect": "none",
+   "expect_value": "",
+   "to": "",
+   "subject": "",
+   "place": ""
+  }
+ ],
+ "i cannot see the github account webpage. where have you opened it?": [
+  {
+   "kind": "goto",
+   "selector": null,
+   "text": "github.com",
+   "expect": "none",
+   "expect_value": "",
+   "to": "",
+   "subject": "",
+   "place": ""
+  }
+ ],
+ "turn, open up two numbers in windows.": [
+  {
+   "kind": "open_app",
+   "selector": null,
+   "text": "calc",
+   "expect": "window_contains",
+   "expect_value": "Calculator",
+   "to": "",
+   "subject": "",
+   "place": ""
+  }
+ ]
+}
