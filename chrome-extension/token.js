@@ -1,0 +1,2 @@
+const TERN_TOKEN = "6f3b9668f5ab273141dd654a9f3c8ead991a13d2d2d34c47bab2957b8ea9a627";
+const TERN_PORT = 47831;
